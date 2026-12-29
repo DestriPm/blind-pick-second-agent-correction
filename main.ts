@@ -2,7 +2,7 @@
  * main.ts - TypeScript Entrypoint for Blind Pick: The Second Agent's Best Correction
  */
 
-import { analyzeCorrection } from './solver';
+import { analyzeCorrection } from './solver.js';
 
 function main(): void {
   console.log("=== Blind Pick: The Second Agent's Best Correction (TypeScript) ===");
